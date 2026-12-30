@@ -7,7 +7,7 @@ Checked exact rational arithmetic and 2D geometric predicates with **no floating
 - `orient(a, b, c)` — exact orientation predicate (fast path + reduced-cofactor fallback).
 - `segments_intersect`, `point_in_polygon`, `polygon_is_simple` — all exact over the rationals.
 
-Zero dependencies. `no_std`. `#![forbid(unsafe_code)]`, `#![deny(clippy::float_arithmetic)]`.
+Zero dependencies. Host crate (std); the geometric kernel avoids all float types and could be carved to no_std in a future release. `#![forbid(unsafe_code)]`, `#![deny(clippy::float_arithmetic)]`.
 
 ## Honest status
 
