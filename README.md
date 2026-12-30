@@ -15,10 +15,12 @@ Part of the Camel D1 MVP (see `camel-cam-core` for the verifier that consumes th
 Exact predicates cost ~3-5x over f64 on hostile inputs but never misclassify. `polygon_is_simple`
 uses the strict §4.2 reading (collinear adjacent triples are non-simple) — fail-closed, documented.
 
-## Demand statement
+## Scope
 
-Unpublished demand: none known. Built because the ob-05 CAD outside-builder asked for "one shared
-exact scalar type" and it was absent from all six estate crates [proved — CRITIQUE-ROLLUP.md:104].
+General-purpose checked exact rational arithmetic and 2D predicates: use it when a floating
+point misclassification near a tolerance boundary is unacceptable. Exact predicates cost ~3-5x
+over f64 on hostile inputs but never guess. `polygon_is_simple` takes the strict reading
+(collinear overlap is non-simple) — fail-closed and documented.
 
 ## License
 
