@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.3.0 — 2027-01-01
+
+### Added
+
+- Seeded property campaign over rational add/sub/mul/div/compare, hostile
+  inputs, and planted overflow refusal. The 0.2.0 kernel sources are unchanged.
+  Published 0.2.0 was already `no_std`; this release does not re-carve.
+
 ## 0.2.0 — 2027-01-01
 
 ### Added

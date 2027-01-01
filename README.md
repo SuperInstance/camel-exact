@@ -39,6 +39,12 @@ The older README sentence said exact predicates cost ~3-5x over f64 on hostile i
 
 `polygon_is_simple` follows the literal §4.2 reading used by the tests: collinear overlap or fold-back is non-simple; a straight continuation of three collinear vertices stays simple.
 
+## Property campaign
+
+Version 0.3.0 adds a seeded property suite over add/sub/mul/div/compare. It
+prints every rate with its denominator. Overflow stays a typed refusal. The
+0.2.0 kernel is unchanged.
+
 ## Honest limits
 
 - 2D only. 3D predicates are a separate crate.

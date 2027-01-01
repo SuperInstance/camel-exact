@@ -13,8 +13,9 @@
 edition = "2021"
 rust-version = "1.70"
 name = "camel-exact"
-version = "0.2.0"
+version = "0.3.0"
 build = false
+exclude = ["target"]
 autolib = false
 autobins = false
 autoexamples = false
@@ -55,6 +56,10 @@ path = "examples/hostile_cost.rs"
 [[test]]
 name = "geom_tests"
 path = "tests/geom_tests.rs"
+
+[[test]]
+name = "properties"
+path = "tests/properties.rs"
 
 [[test]]
 name = "rat_tests"

@@ -1,0 +1,126 @@
+ROOTGATE camel-exact msrv=1.70.0 feat=none src=/home/proart/tmp/wt-grok2-camel-exact/breakthroughs/rnd/camel-exact
+--- prereg sidecars
+/home/proart/tmp/wt-grok7-exact/.research-cache/camel/crates/camel-exact/PRE-REGISTRATION.md: OK
+PRE-REGISTRATION.md: OK
+--- prereg md hashes
+621f039c8526065a15bb4dac209aba9c69d2883bfec0326fbbda2792cd17c13f  PRE-REGISTRATION-0.2.0.md
+7d66df9b9a66c4d7bc4082b3d4e7bc657a14989a992bba3e3549f363706fea18  PRE-REGISTRATION.md
+=== stable_test
+   Compiling camel-exact v0.3.0 (/home/proart/tmp/rootgate/camel-exact)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.76s
+     Running unittests src/lib.rs (target/debug/deps/camel_exact-1ee8aaafee7e2f70)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/geom_tests.rs (target/debug/deps/geom_tests-47d24e7b99c51cd7)
+
+running 8 tests
+test orient_overflow_is_fail_closed ... ok
+test orient_signs ... ok
+test point_in_polygon_concave ... ok
+test point_in_polygon_orientation_independent ... ok
+test point_in_polygon_square ... ok
+test polygon_area_sign_cases ... ok
+test polygon_is_simple_cases ... ok
+test segments_intersect_cases ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/properties.rs (target/debug/deps/properties-79264f7eb3feace4)
+
+running 5 tests
+test hostile_compare_and_div ... ok
+test min_identity_overflow_is_disclosed ... ok
+test planted_overflow_refused ... ok
+test seeded_sample_laws ... ok
+test exhaustive_grid_laws ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+     Running tests/rat_tests.rs (target/debug/deps/rat_tests-d8caccf139134f48)
+
+running 8 tests
+test canonical_parse_rejects ... ok
+test checked_ops ... ok
+test canonical_parse_accepts ... ok
+test div_by_zero ... ok
+test ordering ... ok
+test normalization ... ok
+test overflow_is_reported ... ok
+test roundtrip_string_parse ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests camel_exact
+
+running 1 test
+test src/lib.rs - (line 21) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.78s
+
+stable_test_EXIT=0
+=== msrv_test
+   Compiling camel-exact v0.3.0 (/home/proart/tmp/rootgate/camel-exact)
+    Finished test [unoptimized + debuginfo] target(s) in 5.39s
+     Running unittests src/lib.rs (target/debug/deps/camel_exact-23dc8a75ecafbd58)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/geom_tests.rs (target/debug/deps/geom_tests-7fc6d15b5107e75a)
+
+running 8 tests
+test orient_overflow_is_fail_closed ... ok
+test orient_signs ... ok
+test point_in_polygon_concave ... ok
+test point_in_polygon_square ... ok
+test polygon_area_sign_cases ... ok
+test polygon_is_simple_cases ... ok
+test point_in_polygon_orientation_independent ... ok
+test segments_intersect_cases ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/properties.rs (target/debug/deps/properties-d962e984d5624a28)
+
+running 5 tests
+test min_identity_overflow_is_disclosed ... ok
+test planted_overflow_refused ... ok
+test hostile_compare_and_div ... ok
+test seeded_sample_laws ... ok
+test exhaustive_grid_laws ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests/rat_tests.rs (target/debug/deps/rat_tests-9386dff3253922bb)
+
+running 8 tests
+test canonical_parse_accepts ... ok
+test canonical_parse_rejects ... ok
+test checked_ops ... ok
+test div_by_zero ... ok
+test normalization ... ok
+test ordering ... ok
+test overflow_is_reported ... ok
+test roundtrip_string_parse ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests camel-exact
+
+running 1 test
+test src/lib.rs - (line 21) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.13s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking camel-exact v0.3.0 (/home/proart/tmp/rootgate/camel-exact)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.60s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY camel-exact feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0
