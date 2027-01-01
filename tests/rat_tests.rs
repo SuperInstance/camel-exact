@@ -1,4 +1,10 @@
 //! Exact rational arithmetic tests for `camel-exact`.
+//!
+//! These tests call `Rat::to_canonical_string`, which needs the `alloc`
+//! feature. Default `std` enables `alloc`. A `--no-default-features` build
+//! without `alloc` skips this file.
+
+#![cfg(feature = "alloc")]
 
 use camel_exact::{ExactError, Rat};
 

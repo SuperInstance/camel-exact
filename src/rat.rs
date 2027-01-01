@@ -3,6 +3,13 @@
 use core::cmp::Ordering;
 use core::fmt;
 
+#[cfg(feature = "alloc")]
+use alloc::format;
+#[cfg(feature = "alloc")]
+use alloc::string::String;
+#[cfg(feature = "alloc")]
+use alloc::vec::Vec;
+
 /// Errors returned by exact rational and geometric operations.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum ExactError {
@@ -25,6 +32,7 @@ impl fmt::Display for ExactError {
     }
 }
 
+#[cfg(feature = "std")]
 impl std::error::Error for ExactError {}
 
 /// Greatest common divisor of two unsigned integers. `gcd(0, 0) = 0`.
@@ -107,6 +115,7 @@ fn cmp_abs_frac(mut p: u128, mut q: u128, mut r: u128, mut s: u128) -> Ordering 
 }
 
 /// Append the decimal digits of a non-negative `u128` to `out`.
+#[cfg(feature = "alloc")]
 fn write_u128_decimal(out: &mut Vec<u8>, v: u128) {
     let mut buf = [0u8; 40];
     let mut i = buf.len();
@@ -252,12 +261,18 @@ impl Rat {
     }
 
     /// Canonical textual form `p/q` (always with a denominator).
+    ///
+    /// Available with the `alloc` feature (enabled by default through `std`).
+    #[cfg(feature = "alloc")]
     pub fn to_canonical_string(&self) -> String {
         format!("{}/{}", self.num, self.den)
     }
 
     /// Append the canonical textual form to `out` without intermediate
     /// allocation (used by the canonical encoder on the latency path).
+    ///
+    /// Available with the `alloc` feature (enabled by default through `std`).
+    #[cfg(feature = "alloc")]
     pub fn write_canonical(&self, out: &mut Vec<u8>) {
         if self.num < 0 {
             out.push(b'-');
